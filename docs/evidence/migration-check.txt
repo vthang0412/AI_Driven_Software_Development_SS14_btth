@@ -1,0 +1,102 @@
+{
+  "note": "Thử migration trên BẢN SAO của shop.db thật (chép từ backups/shop-before-express.db), chạy bằng DB_PATH trỏ vào bản sao.",
+  "serverLog": "Dang chay o http://localhost:52005",
+  "columnsAfter": [
+    "id",
+    "customer",
+    "phone",
+    "service",
+    "weight",
+    "total",
+    "status",
+    "received_date",
+    "pickup_date",
+    "delivered_date",
+    "express"
+  ],
+  "rowCountBefore": 6,
+  "rowCountAfter": 6,
+  "apiCount": 6,
+  "allOldFieldsUnchangedAndExpressFalse": true,
+  "uiBadgeCountOnOldOrders": 0,
+  "fieldChecks": [
+    {
+      "id": 1,
+      "customer": "Anh Dũng",
+      "totalBefore": 45000,
+      "totalAfter": 45000,
+      "pickupDateBefore": "2026-12-31",
+      "pickupDateAfter": "2026-12-31",
+      "statusBefore": "delivered",
+      "statusAfter": "delivered",
+      "expressAfterDb": 0,
+      "expressAfterApi": false,
+      "unchanged": true
+    },
+    {
+      "id": 2,
+      "customer": "Chị Mai",
+      "totalBefore": 60000,
+      "totalAfter": 60000,
+      "pickupDateBefore": "2026-12-31",
+      "pickupDateAfter": "2026-12-31",
+      "statusBefore": "ready",
+      "statusAfter": "ready",
+      "expressAfterDb": 0,
+      "expressAfterApi": false,
+      "unchanged": true
+    },
+    {
+      "id": 3,
+      "customer": "Bác Tâm",
+      "totalBefore": 126000,
+      "totalAfter": 126000,
+      "pickupDateBefore": "2027-01-01",
+      "pickupDateAfter": "2027-01-01",
+      "statusBefore": "washing",
+      "statusAfter": "washing",
+      "expressAfterDb": 0,
+      "expressAfterApi": false,
+      "unchanged": true
+    },
+    {
+      "id": 4,
+      "customer": "Chị Hạnh",
+      "totalBefore": 100000,
+      "totalAfter": 100000,
+      "pickupDateBefore": "2027-01-02",
+      "pickupDateAfter": "2027-01-02",
+      "statusBefore": "received",
+      "statusAfter": "received",
+      "expressAfterDb": 0,
+      "expressAfterApi": false,
+      "unchanged": true
+    },
+    {
+      "id": 5,
+      "customer": "Chị Hạnh",
+      "totalBefore": 100000,
+      "totalAfter": 100000,
+      "pickupDateBefore": "2027-01-02",
+      "pickupDateAfter": "2027-01-02",
+      "statusBefore": "received",
+      "statusAfter": "received",
+      "expressAfterDb": 0,
+      "expressAfterApi": false,
+      "unchanged": true
+    },
+    {
+      "id": 6,
+      "customer": "Chị Hạnh",
+      "totalBefore": 90000,
+      "totalAfter": 90000,
+      "pickupDateBefore": "2027-01-02",
+      "pickupDateAfter": "2027-01-02",
+      "statusBefore": "delivered",
+      "statusAfter": "delivered",
+      "expressAfterDb": 0,
+      "expressAfterApi": false,
+      "unchanged": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Báo cáo agent "Hiểu app" (chỉ đọc, chưa sửa — snapshot tại commit gốc `e4b4927`)
 
-> Đây là kết quả giao việc cho subagent đọc hiểu app (`delegation-log.md` mục STT 1). Agent chỉ đọc code, không chạy server, không sửa file. Phần đối chiếu của ngưởi nhận nằm trong `docs/handover.md`.
+> Đây là kết quả giao việc cho subagent đọc hiểu app (`delegation-log.md` mục STT 1). Agent chỉ đọc code, không chạy server, không sửa file. Phần đối chiếu của người nhận nằm trong `docs/handover.md`.
 
 ## 1. App làm gì, dành cho ai, chạy thế nào
 
@@ -58,7 +58,7 @@
 
 - `body(req)` (`server.js:42-50`) nếu JSON rỗng/hỏng trả `{}`; handler tổng không bọc `try/catch`.
 
-## 4. Vòng đờI phiếu giặt & báo cáo doanh thu
+## 4. Vòng đời phiếu giặt & báo cáo doanh thu
 
 - Chuyển trạng thái hợp lệ (`server.js:98-101`, `src/App.jsx:5,76-77`):
   - `received` → `washing` (nút `Chuyển: Đang giặt`) hoặc `cancelled` (nút `Huỷ`, có `window.confirm` tại `src/App.jsx:43`).
@@ -102,7 +102,7 @@ flowchart LR
   N -->|"node:sqlite"| DB
 ```
 
-### 6.2 Vòng đờI phiếu giặt
+### 6.2 Vòng đời phiếu giặt
 
 ```mermaid
 stateDiagram-v2

@@ -1,0 +1,111 @@
+﻿✖ Migration DB cũ giữ nguyên giá và ngày, express mặc định false, không seed thêm, chạy lại lần 2 an toàn (232.2224ms)
+✖ POST /api/orders bỏ trống express hoặc express=false: giá thường, hẹn 2 ngày, express boolean false (152.5578ms)
+✖ POST /api/orders express=true: +30% sau khi giảm 10% từ 5kg, hẹn trả trong ngày (133.4982ms)
+✖ Phiếu gấp giữ express qua các lần đổi trạng thái và cộng đúng tiền vào báo cáo ngày trả (152.0553ms)
+✖ Hàm giá dùng chung calculateOrderTotal trong src/pricing.js khớp 100% số tiền server lưu (1.5812ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 0
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 766.488
+
+✖ failing tests:
+
+test at tests\express.test.js:105:1
+✖ Migration DB cũ giữ nguyên giá và ngày, express mặc định false, không seed thêm, chạy lại lần 2 an toàn (232.2224ms)
+  AssertionError [ERR_ASSERTION]: Phiếu cũ của Anh Cũ không được coi là gấp
+  + actual - expected
+  
+  + undefined
+  - false
+  
+      at TestContext.<anonymous> (file:///C:/Users/Admin/Downloads/homework-session-14/laundry-shop/tests/express.test.js:141:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\express.test.js:164:1
+✖ POST /api/orders bỏ trống express hoặc express=false: giá thường, hẹn 2 ngày, express boolean false (152.5578ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - false
+  
+      at TestContext.<anonymous> (file:///C:/Users/Admin/Downloads/homework-session-14/laundry-shop/tests/express.test.js:169:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\express.test.js:192:1
+✖ POST /api/orders express=true: +30% sau khi giảm 10% từ 5kg, hẹn trả trong ngày (133.4982ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - true
+  
+      at TestContext.<anonymous> (file:///C:/Users/Admin/Downloads/homework-session-14/laundry-shop/tests/express.test.js:197:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\express.test.js:222:1
+✖ Phiếu gấp giữ express qua các lần đổi trạng thái và cộng đúng tiền vào báo cáo ngày trả (152.0553ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  90000 !== 117000
+  
+      at TestContext.<anonymous> (file:///C:/Users/Admin/Downloads/homework-session-14/laundry-shop/tests/express.test.js:227:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1332:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:911:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 90000,
+    expected: 117000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\express.test.js:246:1
+✖ Hàm giá dùng chung calculateOrderTotal trong src/pricing.js khớp 100% số tiền server lưu (1.5812ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'C:\Users\Admin\Downloads\homework-session-14\laundry-shop\src\pricing.js' imported from C:\Users\Admin\Downloads\homework-session-14\laundry-shop\tests\express.test.js
+      at finalizeResolution (node:internal/modules/esm/resolve:271:11)
+      at moduleResolve (node:internal/modules/esm/resolve:865:10)
+      at defaultResolve (node:internal/modules/esm/resolve:992:11)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:701:20)
+      at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:721:38)
+      at ModuleLoader.resolveSync (node:internal/modules/esm/loader:759:56)
+      at #resolve (node:internal/modules/esm/loader:683:17)
+      at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:603:35)
+      at node:internal/modules/esm/loader:632:32
+      at TracingChannel.tracePromise (node:diagnostics_channel:362:14) {
+    code: 'ERR_MODULE_NOT_FOUND',
+    url: 'file:///C:/Users/Admin/Downloads/homework-session-14/laundry-shop/src/pricing.js'
+  }
+

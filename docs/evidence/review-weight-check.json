@@ -1,0 +1,9 @@
+{
+  "note": "Kiem chung phan hoi review ve calculateOrderTotal / preview o App.jsx:25",
+  "negativeWeightInput": -1,
+  "previewForMinus1Kg": "Tạm tính: 0 đ",
+  "reviewerClaimNegativePreviewDisproved": true,
+  "weight150Preview": "Tạm tính: 2.700.000 đ",
+  "weight150SaveMessage": "Số kg không hợp lệ",
+  "weight150SavedInDb": false
+}

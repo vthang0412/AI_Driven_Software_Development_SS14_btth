@@ -1,9 +1,9 @@
 # Kế hoạch yêu cầu đổi: Nhận giặt gấp
 
 - Nguồn yêu cầu: `docs/change-request.md`
-- LờI giao cho agent lập kế hoạch: *"Đọc `docs/change-request.md` ... Lập kế hoạch ngắn, nêu rõ cách giữ dữ liệu đang có trong shop.db. Chờ tôi duyệt rồi mới làm."* (Agent chỉ được đọc, chưa sửa code.)
-- Ngưởi lập kế hoạch: subagent lập kế hoạch (phiên độc lập, chỉ đọc).
-- Ngưởi duyệt: Van Thang (ngưởi nhận bàn giao).
+- Lời giao cho agent lập kế hoạch: *"Đọc `docs/change-request.md` ... Lập kế hoạch ngắn, nêu rõ cách giữ dữ liệu đang có trong shop.db. Chờ tôi duyệt rồi mới làm."* (Agent chỉ được đọc, chưa sửa code.)
+- Người lập kế hoạch: subagent lập kế hoạch (phiên độc lập, chỉ đọc).
+- Người duyệt: Van Thang (người nhận bàn giao).
 - Ngày duyệt: 31/12/2026.
 - **Quyết định: DUYỆT CÓ CHỈNH SỬA (3 điểm chỉnh sửa bên dưới). Chưa sửa code cho tới khi bản duyệt này được commit.**
 
@@ -38,7 +38,7 @@
    - POST `express: true` 5 kg giặt sấy → `117.000`, hẹn `day(0)`.
    - Chạy test thấy đỏ trước → implement → chạy toàn bộ `npm test` xanh sau.
 
-## B. Phần tôi (ngưởi duyệt) đánh giá và chỉnh sửa trước khi cho làm
+## B. Phần tôi (người duyệt) đánh giá và chỉnh sửa trước khi cho làm
 
 Những điểm **đồng ý ngay**: thứ tự migration trước seed (tránh lỗi `no such column: express`), migration nằm ngoài nhánh seed (DB cũ `COUNT(*) > 0` vẫn được thêm cột), `ALTER TABLE ... DEFAULT 0` không đụng `total` cũ, gom hàm `calculateOrderTotal` dùng chung để triệt tiêu tận gốc kiểu lỗi "sửa server quên sửa App.jsx" của phiếu #7, `b.express === true` chặn kiểu dữ liệu lạ, reset form `express` về `false` sau khi lưu.
 

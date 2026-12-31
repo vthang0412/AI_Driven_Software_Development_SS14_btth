@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-12-31T06:03:06.521Z",
+  "dataJsonExists": false,
+  "originalDb": {
+    "path": "C:\\Users\\Admin\\Downloads\\homework-session-14\\laundry-shop\\shop.db",
+    "sizeBytes": 12288,
+    "sha256": "369fcff44bf439844dab52f22e4f47ae8c7e2c7fbd3a009567cc7943b0b346c7"
+  },
+  "backupDb": {
+    "path": "C:\\Users\\Admin\\Downloads\\homework-session-14\\backups\\shop.db.bak-before-express",
+    "sizeBytes": 12288,
+    "sha256": "369fcff44bf439844dab52f22e4f47ae8c7e2c7fbd3a009567cc7943b0b346c7"
+  },
+  "hashMatches": true,
+  "tables": [
+    "orders",
+    "sqlite_sequence"
+  ],
+  "columns": [
+    "id",
+    "customer",
+    "phone",
+    "service",
+    "weight",
+    "total",
+    "status",
+    "received_date",
+    "pickup_date",
+    "delivered_date"
+  ],
+  "rowCount": 6,
+  "backupRowCount": 6,
+  "rowsBeforeMigration": [
+    {
+      "id": 1,
+      "customer": "Anh Dũng",
+      "phone": "0901000111",
+      "service": "wash",
+      "weight": 3,
+      "total": 45000,
+      "status": "delivered",
+      "received_date": "2026-12-29",
+      "pickup_date": "2026-12-31",
+      "delivered_date": "2026-12-31"
+    },
+    {
+      "id": 2,
+      "customer": "Chị Mai",
+      "phone": "0901000222",
+      "service": "wash_iron",
+      "weight": 2,
+      "total": 60000,
+      "status": "ready",
+      "received_date": "2026-12-29",
+      "pickup_date": "2026-12-31",
+      "delivered_date": null
+    },
+    {
+      "id": 3,
+      "customer": "Bác Tâm",
+      "phone": "0901000333",
+      "service": "wash_dry",
+      "weight": 7,
+      "total": 126000,
+      "status": "washing",
+      "received_date": "2026-12-30",
+      "pickup_date": "2027-01-01",
+      "delivered_date": null
+    },
+    {
+      "id": 4,
+      "customer": "Chị Hạnh",
+      "phone": "0901000444",
+      "service": "wash_dry",
+      "weight": 5,
+      "total": 100000,
+      "status": "received",
+      "received_date": "2026-12-31",
+      "pickup_date": "2027-01-02",
+      "delivered_date": null
+    },
+    {
+      "id": 5,
+      "customer": "Chị Hạnh",
+      "phone": "0901888999",
+      "service": "wash_dry",
+      "weight": 5,
+      "total": 100000,
+      "status": "received",
+      "received_date": "2026-12-31",
+      "pickup_date": "2027-01-02",
+      "delivered_date": null
+    },
+    {
+      "id": 6,
+      "customer": "Chị Hạnh",
+      "phone": "0901777888",
+      "service": "wash_dry",
+      "weight": 5,
+      "total": 90000,
+      "status": "delivered",
+      "received_date": "2026-12-31",
+      "pickup_date": "2027-01-02",
+      "delivered_date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+﻿
+> test
+> node --test tests/*.test.js
+
+✔ Bug #7: 5 kg wash_dry must get 10% discount (90,000 not 100,000) (359.2863ms)
+✔ Discount applies from exactly 5 kg for every service (52.0205ms)
+✔ Below 5 kg (4.9 kg) has no discount, above 5 kg (6 kg) still has 10% off (32.2215ms)
+✔ Migration DB cũ giữ nguyên giá và ngày, express mặc định false, không seed thêm, chạy lại lần 2 an toàn (563.1134ms)
+✔ POST /api/orders bỏ trống express hoặc express=false: giá thường, hẹn 2 ngày, express boolean false (174.119ms)
+✔ POST /api/orders express=true: +30% sau khi giảm 10% từ 5kg, hẹn trả trong ngày (195.6779ms)
+✔ Phiếu gấp giữ express qua các lần đổi trạng thái và cộng đúng tiền vào báo cáo ngày trả (233.5254ms)
+✔ Hàm giá dùng chung calculateOrderTotal trong src/pricing.js khớp 100% số tiền server lưu (697.2859ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1970.9442
+

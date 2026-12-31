@@ -1,0 +1,92 @@
+{
+  "ordersBefore": [
+    {
+      "id": 5,
+      "customer": "Chị Hạnh",
+      "phone": "0901888999",
+      "service": "wash_dry",
+      "weight": 5,
+      "total": 100000,
+      "status": "received",
+      "receivedDate": "2026-12-31",
+      "pickupDate": "2027-01-02",
+      "deliveredDate": null
+    },
+    {
+      "id": 4,
+      "customer": "Chị Hạnh",
+      "phone": "0901000444",
+      "service": "wash_dry",
+      "weight": 5,
+      "total": 100000,
+      "status": "received",
+      "receivedDate": "2026-12-31",
+      "pickupDate": "2027-01-02",
+      "deliveredDate": null
+    },
+    {
+      "id": 3,
+      "customer": "Bác Tâm",
+      "phone": "0901000333",
+      "service": "wash_dry",
+      "weight": 7,
+      "total": 126000,
+      "status": "washing",
+      "receivedDate": "2026-12-30",
+      "pickupDate": "2027-01-01",
+      "deliveredDate": null
+    },
+    {
+      "id": 2,
+      "customer": "Chị Mai",
+      "phone": "0901000222",
+      "service": "wash_iron",
+      "weight": 2,
+      "total": 60000,
+      "status": "ready",
+      "receivedDate": "2026-12-29",
+      "pickupDate": "2026-12-31",
+      "deliveredDate": null
+    },
+    {
+      "id": 1,
+      "customer": "Anh Dũng",
+      "phone": "0901000111",
+      "service": "wash",
+      "weight": 3,
+      "total": 45000,
+      "status": "delivered",
+      "receivedDate": "2026-12-29",
+      "pickupDate": "2026-12-31",
+      "deliveredDate": "2026-12-31"
+    }
+  ],
+  "reportBefore": "Hôm nay đã trả 1 phiếu, thu 45.000 đ",
+  "previewBeforeSave": "Tạm tính: 90.000 đ",
+  "savedMessage": "Đã lưu phiếu #6, thành tiền 90.000 đ",
+  "createdOrder": {
+    "id": 6,
+    "customer": "Chị Hạnh",
+    "phone": "0901777888",
+    "service": "wash_dry",
+    "weight": 5,
+    "total": 90000,
+    "status": "received",
+    "receivedDate": "2026-12-31",
+    "pickupDate": "2027-01-02",
+    "deliveredDate": null
+  },
+  "cardAfterWashing": "#6 Chị Hạnh · 0901777888\nGiặt sấy 5 kg · 90.000 đ\nNhận 31/12/2026 · Hẹn trả 02/01/2027 · Đang giặt\nChuyển: Chờ trả",
+  "cardAfterReady": "#6 Chị Hạnh · 0901777888\nGiặt sấy 5 kg · 90.000 đ\nNhận 31/12/2026 · Hẹn trả 02/01/2027 · Chờ trả\nChuyển: Đã trả",
+  "cardAfterDelivered": "#6 Chị Hạnh · 0901777888\nGiặt sấy 5 kg · 90.000 đ\nNhận 31/12/2026 · Hẹn trả 02/01/2027 · Đã trả",
+  "reportAfterDelivered": "Hôm nay đã trả 2 phiếu, thu 135.000 đ",
+  "reportApiToday": {
+    "date": "2026-12-31",
+    "count": 2,
+    "revenue": 135000
+  },
+  "invalidTransitionStatus": 409,
+  "invalidTransitionBody": {
+    "error": "Không chuyển được trạng thái"
+  }
+}

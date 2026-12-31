@@ -1,0 +1,12 @@
+﻿✔ Bug #7: 5 kg wash_dry must get 10% discount (90,000 not 100,000) (207.3176ms)
+✔ Discount applies from exactly 5 kg for every service (42.6651ms)
+✔ Below 5 kg (4.9 kg) has no discount, above 5 kg (6 kg) still has 10% off (20.4428ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 398.5181
+
