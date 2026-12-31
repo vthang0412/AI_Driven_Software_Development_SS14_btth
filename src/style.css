@@ -7,3 +7,6 @@ input, select, button { padding: 8px; font-size: 15px; }
 .card button { margin: 8px 8px 0 0; }
 .msg { color: #b3121b; }
 .report { font-weight: 600; }
+.express-option { display: flex; align-items: center; gap: 4px; font-weight: 600; }
+.express-option input { padding: 0; margin: 0; }
+.express-badge { color: #b3121b; font-weight: 700; }
