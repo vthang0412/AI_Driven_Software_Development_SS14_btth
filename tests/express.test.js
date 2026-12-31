@@ -261,3 +261,52 @@ test('Hàm giá dùng chung calculateOrderTotal trong src/pricing.js khớp 100%
     await srv.stop();
   }
 });
+
+// Các test dưới đây bổ sung sau bước review độc lập (chỉ thêm mới, không sửa các test trên)
+
+test('Sau review: POST bỏ trống express trên DB cũ vừa được migrate vẫn là phiếu thường, phiếu cũ nguyên giá', async () => {
+  const dbFile = 'legacy-migrated-then-post.db';
+  const dbPath = join(tempDir, dbFile);
+  const setupDb = new DatabaseSync(dbPath);
+  setupDb.exec(`CREATE TABLE orders (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    customer TEXT, phone TEXT, service TEXT, weight REAL, total INTEGER,
+    status TEXT, received_date TEXT, pickup_date TEXT, delivered_date TEXT
+  )`);
+  setupDb.prepare('INSERT INTO orders (customer,phone,service,weight,total,status,received_date,pickup_date,delivered_date) VALUES (?,?,?,?,?,?,?,?,?)')
+    .run('Cô Hồng', '0901444555', 'wash', 3, 45000, 'washing', '2026-12-29', '2026-12-31', null);
+  setupDb.close();
+
+  const srv = await startServer(dbFile);
+  try {
+    const created = await postOrder(srv.baseUrl, {service: 'wash_dry', weight: 5});
+    assert.equal(created.status, 201);
+    assert.strictEqual(created.data.express, false);
+    assert.equal(created.data.total, 90000);
+    assert.equal(created.data.pickupDate, day(2));
+
+    const list = await (await fetch(`${srv.baseUrl}/api/orders`)).json();
+    const oldRow = list.find((o) => o.phone === '0901444555');
+    assert.equal(oldRow.total, 45000);
+    assert.equal(oldRow.status, 'washing');
+    assert.equal(oldRow.pickupDate, '2026-12-31');
+    assert.strictEqual(oldRow.express, false);
+  } finally {
+    await srv.stop();
+  }
+});
+
+test('Sau review: khoá hợp đồng express chỉ bật khi là boolean true (chuỗi "true", số 1, null không bật gấp)', async () => {
+  const srv = await startServer('non-boolean-express.db');
+  try {
+    for (const value of ['true', 'false', 1, 0, null]) {
+      const created = await postOrder(srv.baseUrl, {service: 'wash_dry', weight: 3, express: value});
+      assert.equal(created.status, 201);
+      assert.strictEqual(created.data.express, false, `Giá trị ${JSON.stringify(value)} không được bật gấp`);
+      assert.equal(created.data.total, 60000);
+      assert.equal(created.data.pickupDate, day(2));
+    }
+  } finally {
+    await srv.stop();
+  }
+});
